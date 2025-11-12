@@ -1,0 +1,127 @@
+/* Colores base: verdes y azulados */
+:root {
+  --azul-oscuro: #0d3b66;
+  --azul-claro: #5dade2;
+  --verde-suave: #7ec850;
+  --verde-agua: #b2dfdb;
+  --blanco: #ffffff;
+  --gris-claro: #f4f6f7;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--gris-claro);
+  color: #333;
+  line-height: 1.6;
+}
+
+.main-header {
+  background: linear-gradient(135deg, var(--azul-oscuro), var(--verde-suave));
+  color: var(--blanco);
+  text-align: center;
+  padding: 3rem 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.main-header h1 {
+  margin-bottom: 0.3rem;
+  font-size: 2.2rem;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  background-color: var(--azul-oscuro);
+  padding: 0.8rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.navbar a {
+  color: var(--blanco);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: var(--verde-agua);
+}
+
+.content {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.section {
+  background-color: var(--blanco);
+  border-radius: 10px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.section.light {
+  background-color: var(--verde-agua);
+}
+
+.section h2 {
+  color: var(--azul-oscuro);
+  margin-bottom: 1rem;
+}
+
+.section ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.section ul li {
+  background: var(--verde-suave);
+  color: var(--blanco);
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+
+.bi-container {
+  border: 3px solid var(--azul-claro);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.footer {
+  text-align: center;
+  background-color: var(--azul-oscuro);
+  color: var(--blanco);
+  padding: 1rem;
+  font-size: 0.9rem;
+  margin-top: 3rem;
+}
+
+/* --- SECCIÓN DE DETALLE DE SOLUCIONES --- */
+#detalle-soluciones {
+  background-color: var(--blanco);
+  border-top: 5px solid var(--verde-suave);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  margin: 2rem auto;
+  padding: 2rem;
+  max-width: 1000px;
+}
+
+#detalle-soluciones h2 {
+  color: var(--azul-oscuro);
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+#detalle-soluciones p {
+  font-size: 1.05em;
+  color: #333;
+  margin-bottom: 1.2rem;
+  line-height: 1.7;
+  text-align: justify;
+}
